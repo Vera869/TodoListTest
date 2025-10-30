@@ -1,0 +1,36 @@
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 500px;
+  min-height: 1000px;
+}
+
+.sectionForm{
+  background-color: #fffdd0;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.sectionFormHeader{
+  font-size: 40px;
+}
+
+.sectionTodos{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+.sectionTodosHeader{
+  font-size: 35px;
+}
+.sectionTodosItems{
+  display: flex;
+  gap: 12px;
+}

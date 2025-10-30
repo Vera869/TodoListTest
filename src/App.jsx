@@ -1,12 +1,23 @@
-import "./App.scss";
+import S from "./App.module.scss";
+import { Form } from "./components/form/FormComponent";
+import { Todo } from "./components/todos/TodoComponent";
 
 function App() {
   return (
-    <>
-      <h1>Vite + React</h1>
-      <p>fist commit</p>
-      <p>clean template</p>
-    </>
+    <main className={S.main}>
+      <section className={S.sectionForm}>
+        <h1 className={S.sectionFormHeader}>Create todos</h1>
+        <Form />
+      </section>
+      <section className={S.sectionTodos}>
+        <h2 className={S.sectionTodosHeader}>My todo list</h2>
+        <div className={S.sectionTodosItems}>
+          <Todo />
+          <Todo />
+          <Todo />
+        </div>
+      </section>
+    </main>
   );
 }
 
